@@ -31,8 +31,7 @@ This page helps you setting up your local workspace to start developing for (or 
 ![idea](http://puu.sh/brNkV/841b252ce7.png)
 
 ## FAQ
-1. Where do I type the 'command'?
-
+### Where do I type the 'command'?
 * For windows: SHIFT + RIGHTCLICK in your repo folder and select "Open CMD here".
 * For Linux and Mac: Open Terminal (Located in /Applications/Utilities in Mac) type `cd /your/workspacefolder` and type these commands their (Note: use `./gradlew` instead of `gradlew`)
 * On Mac, you can also open Terminal and type in `cd ` (MIND THE SPACE!!!), and open the workspace folder in Finder, and drag the folder icon next to the title into the Terminal then hit enter.
