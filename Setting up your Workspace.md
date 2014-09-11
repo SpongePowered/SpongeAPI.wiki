@@ -13,7 +13,7 @@ This page helps you setting up your local workspace to start developing for (or 
 # Detailed Instructions
 ## Getting Started:
 
-1. [Fork](https://help.github.com/articles/fork-a-repo) the repo. **NOTE: This is the Sponge Repo, not the SpongeAPI repo)
+1. [Fork](https://help.github.com/articles/fork-a-repo) the repo. **NOTE**: This is the Sponge Repo, not the SpongeAPI repo
 2. Clone the mod from **YOUR** forked repo using `git clone https://github.com/<YOUR USERNAME>/Sponge`
 3. Init the submodules using `git submodule update --init --recursive`
 4. Setup the workspace using `gradlew setupDecompWorkspace`
