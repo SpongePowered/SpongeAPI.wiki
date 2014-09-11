@@ -25,6 +25,7 @@ This page helps you setting up your local workspace to start developing for (or 
 ![Eclipse](http://puu.sh/brNgg/031d520d0f.png)
 
 ## Using Idea
+
 1. Do `gradlew idea`
 2. Start up Idea and Open the project
 3. Add the following VM parameters to the server run configuration: `-Dfml.coreMods.load=org.spongepowered.mod.SpongeCoremod`
@@ -35,3 +36,4 @@ This page helps you setting up your local workspace to start developing for (or 
 * For windows: SHIFT + RIGHTCLICK in your repo folder and select "Open CMD here".
 * For Linux and Mac: Open Terminal (Located in /Applications/Utilities in Mac) type `cd /your/workspacefolder` and type these commands their (Note: use `./gradlew` instead of `gradlew`)
 * On Mac, you can also open Terminal and type in `cd ` (MIND THE SPACE!!!), and open the workspace folder in Finder, and drag the folder icon next to the title into the Terminal then hit enter.
+* If you don't see the "Minecraft Server" application in IDEA, you may have opened the project before running 'gradlew idea'.  If you haven't made any customizations, you can remove the .idea folder, and re-open the project using the Sponge.ipr file.
