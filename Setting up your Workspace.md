@@ -1,4 +1,4 @@
-This page helps you setting up your local workspace to start developing for (or with) sponge.
+This page helps you setting up your local workspace to start developing for (or with) the SpongeAPI.
 
 # Prerequisites
 * [Java JDK installed](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Java 6 is recommended but not required for compilation. 
@@ -13,23 +13,18 @@ This page helps you setting up your local workspace to start developing for (or 
 # Detailed Instructions
 ## Getting Started:
 
-1. [Fork](https://help.github.com/articles/fork-a-repo) the repo. **NOTE**: This is the Sponge Repo, not the SpongeAPI repo
+1. [Fork](https://help.github.com/articles/fork-a-repo) the repo.
 2. Clone the mod from **YOUR** forked repo using `git clone https://github.com/<YOUR USERNAME>/Sponge`
-3. Init the submodules using `git submodule update --init --recursive`
-4. Setup the workspace using `gradlew setupDecompWorkspace`
 
 ## Using Eclipse
 1. Do `gradlew eclipse`
 2. Startup Eclipse using your repo folder as workspace
-3. Add the following VM parameters to the server run configuration: `-Dfml.coreMods.load=org.spongepowered.mod.SpongeCoremod`
-![Eclipse](http://puu.sh/brNgg/031d520d0f.png)
 
 ## Using Idea
 
 1. Do `gradlew idea`
 2. Start up Idea and Open the project
-3. Add the following VM parameters to the server run configuration: `-Dfml.coreMods.load=org.spongepowered.mod.SpongeCoremod`
-![idea](http://puu.sh/brNkV/841b252ce7.png)
+3. Add the following VM parameters to the server run configuration: 
 
 ## FAQ
 ### Where do I type the 'command'?
