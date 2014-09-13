@@ -8,7 +8,7 @@ This page helps you setting up your local workspace to start developing for (or 
 # Short Instructions
 1. Clone this repository using `git clone https://github.com/SpongePowered/SpongeAPI.git`.
 2. `cd` (or `dir` on windows) into the created directory
-3. run `./gradlew $EDITOR` (`gradle.bat $EDITOR` on windows), where $EDITOR is either "idea" or "eclipse" to your preference.
+3. run `./gradlew $EDITOR` (`gradlew.bat $EDITOR` on windows), where $EDITOR is either "idea" or "eclipse" to your preference.
 
 # Detailed Instructions
 ## Getting Started:
