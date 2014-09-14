@@ -8,7 +8,7 @@ This page helps you setting up your local workspace to start developing for (or 
 # Short Instructions
 1. Clone this repository using `git clone https://github.com/SpongePowered/SpongeAPI.git`.
 2. `cd` into the created directory
-3. run `./gradlew $EDITOR` (`gradlew.bat $EDITOR` on windows), where $EDITOR is either "idea" or "eclipse" to your preference.
+3. run `./gradlew $EDITOR` (`gradlew.bat $EDITOR` on windows), where `$EDITOR` is either `idea` or `eclipse` depending on your preference.
 
 # Detailed Instructions
 ## Getting Started:
@@ -17,12 +17,12 @@ This page helps you setting up your local workspace to start developing for (or 
 2. Clone the mod from **YOUR** forked repo using `git clone https://github.com/<YOUR USERNAME>/Sponge`
 
 ## Using Eclipse
-1. Do `gradlew eclipse`
+1. Do `./gradlew eclipse`
 2. Startup Eclipse using your repo folder as workspace
 
 ## Using Idea
 
-1. Do `gradlew idea`
+1. Do `./gradlew idea`
 2. Start up Idea and Open the project
 3. Add the following VM parameters to the server run configuration: 
 
