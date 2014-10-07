@@ -1,2 +1,2 @@
 Welcome to the SpongeAPI wiki!
-Click "Setting up the workspace" to get started.
+Click "Setting up your workspace" to get started.
