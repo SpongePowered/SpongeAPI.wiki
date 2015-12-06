@@ -1,8 +1,8 @@
 This page helps you setting up your local workspace to start developing for (or with) the SpongeAPI.
 
 # Prerequisites
-* [Java JDK installed](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Java 6 is recommended but not required for compilation. 
-* [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-standard-44/lunar) or [IntelliJ IDEA](http://www.jetbrains.com/idea/download/) installed.
+* [Java JDK installed](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Java 8 or later is required for compilation. 
+* [Eclipse](https://www.eclipse.org/downloads/packages/) or [IntelliJ IDEA](http://www.jetbrains.com/idea/download/) installed.
 * Git installed. If you aren't familiar with git I recommend using [SourceTree](http://www.sourcetreeapp.com/).
 
 # Short Instructions
@@ -14,7 +14,7 @@ This page helps you setting up your local workspace to start developing for (or 
 ## Getting Started:
 
 1. [Fork](https://help.github.com/articles/fork-a-repo) the repo.
-2. Clone the mod from **YOUR** forked repo using `git clone https://github.com/<YOUR USERNAME>/Sponge`
+2. Clone the API from **YOUR** forked repo using `git clone https://github.com/<YOUR USERNAME>/SpongeAPI`
 
 ## Using Eclipse
 1. Do `./gradlew eclipse`
@@ -24,7 +24,6 @@ This page helps you setting up your local workspace to start developing for (or 
 
 1. Do `./gradlew idea`
 2. Start IDEA and open the project
-3. Add the following VM parameters to the server run configuration: 
 
 ## FAQ
 ### Where do I type the 'command'?
